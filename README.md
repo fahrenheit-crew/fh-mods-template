@@ -6,4 +6,4 @@ that allows easy copying to your installation for testing.
 
 ## How to use
 
-Open the [modding quick-start guide](https://github.com/fahrenheit-crew/fahrenheit/wiki/Modding-quick-start-guide) in the Fahrenheit wiki and follow along.
+Open the [modding quick-start guide](https://github.com/fahrenheit-crew/fahrenheit/blob/main/docs/guides/guide-quick-start.md) in the Fahrenheit wiki and follow along.
