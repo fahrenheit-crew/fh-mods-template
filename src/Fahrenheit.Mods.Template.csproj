@@ -13,13 +13,13 @@ See https://learn.microsoft.com/en-us/visualstudio/msbuild/msbuild-properties?vi
 Make sure you read:
 - https://github.com/fahrenheit-crew/fahrenheit/wiki/Manifests#manifests-for-code-mods.
 -->
-<Project Sdk="Fahrenheit.Sdk/1.0.0-alpha12">
+<Project Sdk="Fahrenheit.Sdk/1.0.0">
     <PropertyGroup>
         <AssemblyName>fhtemplate</AssemblyName>
         <AssemblyTitle>Template Mod</AssemblyTitle>
         <Product>Template Mod</Product>
         <Description>This is a description of your mod.</Description>
-        <Version>1.0.0-alpha</Version>
+        <Version>1.0.0</Version>
         <Authors>You!</Authors>
         <RepositoryType>git</RepositoryType>
         <RepositoryUrl>https://github.com/fahrenheit-crew/fh-mods-template</RepositoryUrl>
